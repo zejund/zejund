@@ -9,7 +9,7 @@
 * 📬 How to reach me:
   * [Email->](mailto:name@email.com)
   * [Linkedin->](https://www.linkedin.com/in/zejlin)
-  * [Website->](https://crysple.github.io/about/)
+  * [Website->](https://zejund.github.io/about/)
   
   
-![My GitHub Status](https://github-readme-stats.vercel.app/api?username=crysple&show_icons=true)
+![My GitHub Status](https://github-readme-stats.vercel.app/api?username=zejund&show_icons=true)
